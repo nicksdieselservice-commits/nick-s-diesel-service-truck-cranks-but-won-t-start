@@ -1,0 +1,823 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Truck cranks but won't start? Learn the common causes, simple checks, diagnostic steps, and when to call a diesel mechanic.">
+  <title>Truck Cranks But Won’t Start – Simple Checks Before Calling a Diesel Mechanic</title>
+
+  <style>
+    :root {
+      --bg: #f4f6f8;
+      --surface: #ffffff;
+      --surface-soft: #f8fafb;
+      --text: #17202a;
+      --muted: #5d6873;
+      --border: #dfe5e9;
+      --primary: #17324d;
+      --primary-dark: #0d2438;
+      --accent: #c77b21;
+      --accent-dark: #a96112;
+      --success: #2f6f52;
+      --shadow: 0 10px 30px rgba(17, 31, 44, 0.08);
+      --shadow-hover: 0 16px 38px rgba(17, 31, 44, 0.13);
+      --radius: 14px;
+      --max-width: 1040px;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: Inter, ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI",
+        Roboto, Helvetica, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.75;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    a {
+      color: inherit;
+    }
+
+    .page-header {
+      position: relative;
+      overflow: hidden;
+      background:
+        linear-gradient(135deg, rgba(13, 36, 56, 0.98), rgba(23, 50, 77, 0.95)),
+        #17324d;
+      color: #fff;
+      padding: 76px 20px 88px;
+    }
+
+    .page-header::before {
+      content: "";
+      position: absolute;
+      width: 340px;
+      height: 340px;
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      border-radius: 50%;
+      right: -100px;
+      top: -130px;
+    }
+
+    .page-header::after {
+      content: "";
+      position: absolute;
+      width: 220px;
+      height: 220px;
+      border: 1px solid rgba(255, 255, 255, 0.06);
+      border-radius: 50%;
+      left: -100px;
+      bottom: -130px;
+    }
+
+    .header-inner {
+      position: relative;
+      z-index: 1;
+      max-width: var(--max-width);
+      margin: 0 auto;
+    }
+
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 9px;
+      margin-bottom: 20px;
+      color: #e6b36d;
+      font-size: 0.82rem;
+      font-weight: 800;
+      letter-spacing: 0.13em;
+      text-transform: uppercase;
+    }
+
+    .eyebrow::before {
+      content: "";
+      width: 30px;
+      height: 2px;
+      background: var(--accent);
+    }
+
+    h1 {
+      max-width: 850px;
+      font-size: clamp(2.15rem, 5vw, 4rem);
+      line-height: 1.12;
+      letter-spacing: -0.035em;
+      margin-bottom: 24px;
+    }
+
+    .intro-lead {
+      max-width: 780px;
+      color: #dbe4eb;
+      font-size: clamp(1rem, 2vw, 1.18rem);
+      line-height: 1.8;
+    }
+
+    .intro-lead strong {
+      color: #fff;
+    }
+
+    .content-wrap {
+      max-width: var(--max-width);
+      margin: -42px auto 80px;
+      padding: 0 20px;
+      position: relative;
+      z-index: 2;
+    }
+
+    .article {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      box-shadow: var(--shadow);
+      overflow: hidden;
+    }
+
+    .article-inner {
+      padding: clamp(28px, 5vw, 58px);
+    }
+
+    .section {
+      padding: 0 0 54px;
+      margin-bottom: 54px;
+      border-bottom: 1px solid var(--border);
+      animation: reveal 0.7s ease both;
+    }
+
+    .section:last-child {
+      margin-bottom: 0;
+      padding-bottom: 0;
+      border-bottom: 0;
+    }
+
+    h2 {
+      color: var(--primary);
+      font-size: clamp(1.55rem, 3vw, 2.2rem);
+      line-height: 1.25;
+      letter-spacing: -0.025em;
+      margin-bottom: 24px;
+      position: relative;
+      padding-left: 18px;
+    }
+
+    h2::before {
+      content: "";
+      position: absolute;
+      left: 0;
+      top: 0.18em;
+      width: 4px;
+      height: calc(100% - 0.36em);
+      border-radius: 5px;
+      background: var(--accent);
+    }
+
+    h3 {
+      color: var(--primary-dark);
+      font-size: clamp(1.15rem, 2vw, 1.42rem);
+      line-height: 1.35;
+      margin: 34px 0 13px;
+    }
+
+    p {
+      margin-bottom: 19px;
+      color: #35414b;
+    }
+
+    p:last-child {
+      margin-bottom: 0;
+    }
+
+    strong {
+      color: #202c35;
+      font-weight: 750;
+    }
+
+    ul {
+      margin: 20px 0 25px 22px;
+      padding: 0;
+    }
+
+    li {
+      margin: 10px 0;
+      padding-left: 7px;
+      color: #35414b;
+    }
+
+    li::marker {
+      color: var(--accent);
+    }
+
+    .notice {
+      margin: 28px 0;
+      padding: 20px 22px;
+      background: var(--surface-soft);
+      border: 1px solid var(--border);
+      border-left: 4px solid var(--accent);
+      border-radius: 10px;
+    }
+
+    .notice p {
+      margin: 0;
+    }
+
+    .cta-button {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      margin: 8px 0 18px;
+      padding: 13px 20px;
+      border-radius: 9px;
+      background: var(--primary);
+      color: #fff;
+      text-decoration: none;
+      font-weight: 750;
+      font-size: 0.94rem;
+      letter-spacing: 0.005em;
+      border: 1px solid var(--primary);
+      box-shadow: 0 6px 15px rgba(13, 36, 56, 0.15);
+      transition:
+        transform 0.2s ease,
+        background 0.2s ease,
+        box-shadow 0.2s ease;
+    }
+
+    .cta-button strong {
+      color: #fff;
+    }
+
+    .cta-button::after {
+      content: "→";
+      font-size: 1.1rem;
+      transition: transform 0.2s ease;
+    }
+
+    .cta-button:hover {
+      background: var(--accent-dark);
+      border-color: var(--accent-dark);
+      transform: translateY(-2px);
+      box-shadow: 0 9px 22px rgba(13, 36, 56, 0.2);
+    }
+
+    .cta-button:hover::after {
+      transform: translateX(3px);
+    }
+
+    .cta-button:focus-visible,
+    .faq-question:focus-visible {
+      outline: 3px solid rgba(199, 123, 33, 0.35);
+      outline-offset: 3px;
+    }
+
+    .service-cta {
+      margin-top: 25px;
+      padding: 28px;
+      background: linear-gradient(145deg, #f7f9fa, #eef2f5);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+    }
+
+    .service-cta p:last-child {
+      margin-bottom: 0;
+    }
+
+    .faq-section {
+      padding-top: 4px;
+    }
+
+    .faq-intro {
+      color: var(--muted);
+      margin-bottom: 25px;
+    }
+
+    .faq-list {
+      display: grid;
+      gap: 11px;
+    }
+
+    .faq-item {
+      border: 1px solid var(--border);
+      border-radius: 11px;
+      overflow: hidden;
+      background: var(--surface);
+      transition:
+        border-color 0.2s ease,
+        box-shadow 0.2s ease,
+        transform 0.2s ease;
+    }
+
+    .faq-item:hover {
+      border-color: #c7d0d7;
+      box-shadow: 0 6px 18px rgba(17, 31, 44, 0.06);
+    }
+
+    .faq-question {
+      width: 100%;
+      border: 0;
+      background: transparent;
+      color: var(--primary-dark);
+      padding: 20px 22px;
+      text-align: left;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 18px;
+      font: inherit;
+      font-weight: 750;
+      font-size: 1rem;
+      line-height: 1.5;
+    }
+
+    .faq-icon {
+      flex: 0 0 auto;
+      width: 28px;
+      height: 28px;
+      display: grid;
+      place-items: center;
+      border-radius: 50%;
+      background: #eef2f5;
+      color: var(--primary);
+      font-size: 1.2rem;
+      transition:
+        transform 0.3s ease,
+        background 0.3s ease;
+    }
+
+    .faq-question[aria-expanded="true"] .faq-icon {
+      transform: rotate(45deg);
+      background: #f5e6d3;
+      color: var(--accent-dark);
+    }
+
+    .faq-answer {
+      display: grid;
+      grid-template-rows: 0fr;
+      transition: grid-template-rows 0.32s ease;
+    }
+
+    .faq-answer-inner {
+      overflow: hidden;
+    }
+
+    .faq-answer p {
+      padding: 0 22px 21px;
+      margin: 0;
+      color: var(--muted);
+    }
+
+    .faq-item.open .faq-answer {
+      grid-template-rows: 1fr;
+    }
+
+    .article-footer {
+      margin-top: 48px;
+      padding-top: 28px;
+      border-top: 1px solid var(--border);
+      color: #71808c;
+      font-size: 0.9rem;
+      text-align: center;
+    }
+
+    @keyframes reveal {
+      from {
+        opacity: 0;
+        transform: translateY(16px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    @media (max-width: 700px) {
+      .page-header {
+        padding: 54px 18px 72px;
+      }
+
+      .content-wrap {
+        padding: 0 12px;
+        margin-top: -32px;
+      }
+
+      .article {
+        border-radius: 14px;
+      }
+
+      .article-inner {
+        padding: 27px 20px 38px;
+      }
+
+      .section {
+        padding-bottom: 40px;
+        margin-bottom: 40px;
+      }
+
+      h2 {
+        padding-left: 14px;
+      }
+
+      .cta-button {
+        width: 100%;
+        text-align: center;
+      }
+
+      .service-cta {
+        padding: 21px;
+      }
+
+      .faq-question {
+        padding: 17px;
+      }
+
+      .faq-answer p {
+        padding: 0 17px 18px;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html {
+        scroll-behavior: auto;
+      }
+
+      *,
+      *::before,
+      *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+      }
+    }
+  </style>
+
+</head>
+
+<body>
+
+  <header class="page-header">
+    <div class="header-inner">
+      <div class="eyebrow">Diesel Truck Repair Resource</div>
+      <h1>Truck Cranks But Won’t Start – Simple Checks Before Calling a Diesel Mechanic</h1>
+      <p class="intro-lead">
+        You turn the key, the engine spins, but the truck never started. The starter sounds normal, yet the engine just keeps cranking. If your <strong>truck cranks but won't start</strong>, don't assume you need a new starter or injectors right away.
+      </p>
+    </div>
+  </header>
+
+  <main class="content-wrap">
+    <article class="article">
+      <div class="article-inner">
+
+```
+    <section class="section">
+      <p>
+        A cranking engine tells you that the starter is turning the engine, but something is preventing combustion from happening. On a diesel truck, the cause can be as simple as a fuel delivery problem or as involved as an electrical, sensor, or engine issue.
+      </p>
+
+      <p>
+        Before replacing expensive parts, there are a few things you can check.
+      </p>
+    </section>
+
+    <section class="section">
+      <h2>What Does It Mean When a Truck Cranks But Won't Start?</h2>
+
+      <p>
+        When a
+        <a class="cta-button" href="https://maps.app.goo.gl/7Z5JaNRGtZbmQ1Lb8" target="_blank" rel="noopener noreferrer"><strong>truck turns over but won’t start</strong></a>
+        the starter is rotating the engine, but the engine isn't producing enough combustion to run on its own.
+      </p>
+
+      <p>
+        A diesel engine needs the right combination of fuel, air, compression, and proper injection timing. If one of these is missing, the engine may crank normally without starting.
+      </p>
+
+      <p>You may notice:</p>
+
+      <ul>
+        <li>The engine cranks at normal speed but never fires.</li>
+        <li>The truck starts instantly and then shuts off.</li>
+        <li>The engine cranks longer than usual before starting.</li>
+        <li>You hear normal cranking but get no ignition.</li>
+        <li>The truck starts after sitting for a while but won't restart consistently.</li>
+      </ul>
+
+      <p>
+        These symptoms can point toward different problems, so replacing parts based only on the symptom can become expensive.
+      </p>
+    </section>
+
+    <section class="section">
+      <h2>Common Causes of a Diesel Truck That Cranks But Doesn't Start</h2>
+
+      <h3>Fuel Delivery Problems</h3>
+
+      <p>
+        One of the first things to assess is whether fuel is actually reaching the engine at the pressure it needs.
+      </p>
+
+      <p>
+        A <strong>diesel truck cranks but doesn’t start</strong> because of a clogged fuel filter, weak fuel pump, low fuel pressure, air in the fuel system, or a fuel supply problem.
+      </p>
+
+      <p>
+        If the fuel filter was recently changed, check whether the system was properly primed. Air introduced during filter replacement can sometimes prevent a diesel from starting.
+      </p>
+
+      <p>
+        Don't automatically assume the injectors are bad. Fuel pressure and delivery should be tested before expensive injector replacement.
+      </p>
+
+      <h3>Weak Batteries</h3>
+
+      <p>
+        Diesel engines need strong cranking power. Even when the starter is turning the engine, batteries that are weak can cause cranking speed or electrical voltage to drop what the engine management system needs.
+      </p>
+
+      <p>
+        Check the battery terminals for corrosion or loose connections. If the truck has multiple batteries, don't imagine one good battery means the entire system is healthy. A slow or unusually laboured crank is a useful clue.
+      </p>
+
+      <h3>Air or Fuel System Leakage</h3>
+
+      <p>
+        A fuel system that is pulling air can cause hard starting or a no-start condition. This can happen because of a damaged fuel line, loose connection, faulty seal, or another leakage in the fuel supply system.
+      </p>
+
+      <p>
+        If the truck starts after extended cranking or it starts and then stalls, fuel supply should be investigated.
+      </p>
+
+      <p>
+        Look for visible leaks, wet areas around fuel connections, or anything that appears loose or damaged. Don't open high-pressure diesel fuel lines while the engine is running.
+      </p>
+
+      <h3>Faulty Sensors or Electrical Problems</h3>
+
+      <p>
+        Modern diesel trucks depend heavily on electric signals. The engine computer needs information from sensors to determine when and how to inject fuel.
+      </p>
+
+      <p>
+        A failed crankshaft position sensor, camshaft position sensor, wiring problem, blown fuse, or poor electrical connection can prevent the engine from starting.
+      </p>
+
+      <p>
+        This is one reason guessing and replacing parts isn't a good diagnostic strategy. A scanning tool and electrical testing can help to determine whether the engine computer is receiving the signals it needs.
+      </p>
+
+      <h3>Cold Weather and Starting Conditions</h3>
+
+      <p>
+        Cold temperatures can make diesel starting problems more noticeable.
+      </p>
+
+      <p>
+        Depending on the truck, glow plugs, intake heating systems, batteries, fuel condition, and other components may affect cold starting. If the truck starts normally when warm but struggles after sitting overnight in cold weather, tell the technician exactly when the problem occurs.
+      </p>
+
+      <p>
+        That information can narrow the diagnosis substantially.
+      </p>
+    </section>
+
+    <section class="section">
+      <h2>DIY Checks Before Calling a Mechanic</h2>
+
+      <p>
+        Before scheduling a repair, start with simple checks.
+      </p>
+
+      <p>
+        First, make sure the truck actually has fuel. Check the fuel gauge, but remember that a gauge isn't always perfectly reliable.
+      </p>
+
+      <p>
+        Next, inspect the battery terminals and cables. Look for corrosion, looseness or obvious damage.
+      </p>
+
+      <p>
+        Listen to the cranking sound. Is it strong and consistent, or does the engine sound unusually slow? A change in cranking speed can provide an important clue.
+      </p>
+
+      <p>
+        Check for warning lights on the dashboard and note any messages displayed. If you have access to a suitable scan tool, check for diagnostic troubles.
+      </p>
+
+      <p>
+        If the fuel filter was recently replaced or fuel system work was performed, mention that when seeking help. Recent repairs can provide a valuable diagnostic clue.
+      </p>
+    </section>
+
+    <section class="section">
+      <h2>Why You Shouldn't Keep Cranking It</h2>
+
+      <p>
+        Repetitively cranking a truck won't fix the underlying problem.
+      </p>
+
+      <p>
+        Long periods of cranking can drain the batteries and place additional strain on the starting system. If the truck isn't starting after reasonable attempts, stop and investigate instead of continuing to crank it again and again.
+      </p>
+
+      <p>
+        More importantly, don't start replacing major components simply because the truck won't fire. A fuel pressure problem doesn't require an injector replacement, and an electrical problem won't be solved by installing another starter.
+      </p>
+
+      <p>
+        The correct diagnosis should come first.
+      </p>
+    </section>
+
+    <section class="section">
+      <h2>How a Professional Diagnoses The Problem</h2>
+
+      <p>
+        A proper diagnosis starts by determining what the engine is actually missing.
+      </p>
+
+      <p>
+        A diesel technician may check battery voltage and cranking performance, scan for fault codes, verify fuel supply and pressure, inspect the fuel system for air intrusion, and test relevant electrical circuits and sensors.
+      </p>
+
+      <p>
+        The technician may also compare engine data while the truck is cranking. This can help determine whether the engine computer is seeing the correct crank and cam signals and whether the conditions required for fuel injection are present.
+      </p>
+
+      <p>
+        This approach helps to identify the failed component instead of replacing parts through trial and error.
+      </p>
+    </section>
+
+    <section class="section">
+      <h2>When Should You Call a Diesel Mechanic?</h2>
+
+      <p>
+        If the basic checks don't reveal the problem, or the truck is stranded and you need it back on the road, professional diagnostics are the safer next step.
+      </p>
+
+      <p>
+        You should especially seek help if the truck has no-start symptoms after recent fuel-system work, repeatedly stalls, has warning lights, shows unusual smoke, or has a significant change in cranking behaviour.
+      </p>
+
+      <div class="service-cta">
+        <p>
+          <a class="cta-button" href="https://maps.app.goo.gl/7Z5JaNRGtZbmQ1Lb8" target="_blank" rel="noopener noreferrer"><strong>Nick’s Diesel Service</strong></a>
+          provides mobile and roadside truck repair for customers who need help where their truck is located. Our focus is on finding the actual problem before recommending unnecessary parts.
+        </p>
+      </div>
+
+      <p>
+        If your <strong>truck engine cranks but won’t fire</strong>, don't guess at the repair. Check the basics first, then have the fuel, electrical, and engine systems properly diagnosed. Getting the cause right can save you time, money, and another breakdown on the road.
+      </p>
+    </section>
+
+    <section class="section faq-section">
+      <h2>FAQs</h2>
+
+      <p class="faq-intro">
+        Find answers to common questions about a truck that cranks but won't start.
+      </p>
+
+      <div class="faq-list">
+
+        <div class="faq-item">
+          <button class="faq-question" type="button" aria-expanded="false" aria-controls="faq-answer-1">
+            <span>Why does my truck crank normally but not start?</span>
+            <span class="faq-icon" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-answer" id="faq-answer-1">
+            <div class="faq-answer-inner">
+              <p>
+                A truck can crank normally but fail to start because of fuel delivery problems, air in the fuel system, weak batteries, faulty sensors, electrical issues, or insufficient conditions for diesel combustion.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question" type="button" aria-expanded="false" aria-controls="faq-answer-2">
+            <span>Can a truck crank but not start because of a bad battery?</span>
+            <span class="faq-icon" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-answer" id="faq-answer-2">
+            <div class="faq-answer-inner">
+              <p>
+                Yes. A diesel may still crank with weak batteries, but low voltage or insufficient cranking speed can prevent the engine from starting properly.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question" type="button" aria-expanded="false" aria-controls="faq-answer-3">
+            <span>Should I replace the fuel injectors if my diesel truck won't start?</span>
+            <span class="faq-icon" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-answer" id="faq-answer-3">
+            <div class="faq-answer-inner">
+              <p>
+                Not without proper testing. Fuel pressure, fuel supply, air intrusion, electrical signals, and injector operation should be checked before spending money on injectors.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question" type="button" aria-expanded="false" aria-controls="faq-answer-4">
+            <span>How long should I keep cranking a truck that won't start?</span>
+            <span class="faq-icon" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-answer" id="faq-answer-4">
+            <div class="faq-answer-inner">
+              <p>
+                Avoid repeated or extended cranking. It can drain the batteries and put unnecessary strain on the starting system. If basic checks don't identify the problem, stop cranking and have the truck diagnosed.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question" type="button" aria-expanded="false" aria-controls="faq-answer-5">
+            <span>When should I call a diesel mechanic for a truck that won't start?</span>
+            <span class="faq-icon" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-answer" id="faq-answer-5">
+            <div class="faq-answer-inner">
+              <p>
+                Call a mechanic when basic fuel and battery checks don't solve the problem, especially if the truck is stranded, recently had fuel-system work, stalls repeatedly, or has warning lights. Proper diagnostics can identify the fault before expensive parts are replaced.
+              </p>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <footer class="article-footer">
+      Professional diesel troubleshooting starts with accurate diagnosis—not unnecessary parts replacement.
+    </footer>
+
+  </div>
+</article>
+```
+
+  </main>
+
+  <script>
+    document.addEventListener("DOMContentLoaded", () => {
+      const faqButtons = document.querySelectorAll(".faq-question");
+
+      faqButtons.forEach((button) => {
+        button.addEventListener("click", () => {
+          const item = button.closest(".faq-item");
+          const isOpen = item.classList.contains("open");
+
+          document.querySelectorAll(".faq-item.open").forEach((openItem) => {
+            openItem.classList.remove("open");
+            openItem.querySelector(".faq-question").setAttribute("aria-expanded", "false");
+          });
+
+          if (!isOpen) {
+            item.classList.add("open");
+            button.setAttribute("aria-expanded", "true");
+          }
+        });
+      });
+
+      const sections = document.querySelectorAll(".section");
+
+      if ("IntersectionObserver" in window) {
+        const observer = new IntersectionObserver(
+          (entries, observerInstance) => {
+            entries.forEach((entry) => {
+              if (entry.isIntersecting) {
+                entry.target.style.animationPlayState = "running";
+                observerInstance.unobserve(entry.target);
+              }
+            });
+          },
+          {
+            threshold: 0.08
+          }
+        );
+
+        sections.forEach((section) => {
+          section.style.animationPlayState = "paused";
+          observer.observe(section);
+        });
+      }
+    });
+  </script>
+
+</body>
+</html>
